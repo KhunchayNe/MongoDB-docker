@@ -57,3 +57,15 @@ node src/index.js
 ## Backup and Restore
 
 Database backups are stored in the `./backups` directory.
+
+
+##Genarate 50 student
+```bash
+docker exec -it mongodb \
+mongosh \
+  -u admin \
+  -p password \   
+  --authenticationDatabase admin \
+  classdb \
+  /setup-data.js
+```

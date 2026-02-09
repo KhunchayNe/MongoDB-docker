@@ -13,6 +13,7 @@ services:
       - mongodb_data:/data/db
       - mongodb_config:/data/configdb
       - ./backups:/backups
+      - ./setup-data.js:/setup-data.js  # Mount script
     networks:
       - mongodb-network
     healthcheck:
